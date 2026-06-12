@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR Consulting & HR Services | Premier Recruitment Agency in Gandhidham, Gujarat</title>
+  <meta name="description" content="A R Consulting & Human Resource Services – Gandhidham's trusted HR consultancy. Expert recruitment, executive search, staffing solutions & talent acquisition across Gujarat and India." />
+  <meta name="keywords" content="HR consultancy Gandhidham, recruitment agency Kutch, staffing solutions Gujarat, talent acquisition India, executive search Gandhidham" />
+  <meta name="author" content="A R Consulting & Human Resource Services" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.arconsultinghr.in/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AR Consulting & HR Services | Premier Recruitment Agency Gandhidham" />
+  <meta property="og:description" content="Connecting top talent with leading organisations across Gujarat and India. Trusted HR consultancy since 2010." />
+  <meta property="og:url" content="https://www.arconsultinghr.in/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "A R Consulting & Human Resource Services",
+    "description": "Premier HR consultancy and recruitment agency in Gandhidham, Kutch, Gujarat",
+    "url": "https://www.arconsultinghr.in",
+    "telephone": "+91-98765-43210",
+    "email": "info@arconsultinghr.in",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ward 12-B, Sector 8, Near Bus Stand",
+      "addressLocality": "Gandhidham",
+      "addressRegion": "Gujarat",
+      "postalCode": "370201",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 23.0753, "longitude": 70.1337 },
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "priceRange": "₹₹"
+  }
+  </script>
+
+  <!-- Favicons -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A3D62'/><text y='.9em' font-size='70' x='14'>AR</text></svg>" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="navbar-brand-wrapper">
+          <div class="brand-logo-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="brand-text">
+            <div class="brand-name">A R Consulting</div>
+            <div class="brand-tagline">Human Resource Services</div>
+          </div>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="jobs.html">Job Openings</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="employers.html">For Employers</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="candidates.html">For Candidates</a></li>
+          <li class="nav-item ms-lg-2"><a class="nav-link nav-link-custom navbar-cta" href="contact.html"><i class="fas fa-phone-alt me-1"></i>Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero-section" aria-label="Hero">
+    <div class="hero-bg-image"></div>
+    <div class="hero-overlay"></div>
+    <canvas id="heroCanvas" class="hero-particles" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="hero-badge fade-up"><i class="fas fa-star"></i> Gandhidham's Most Trusted HR Consultancy</div>
+          <h1 class="hero-title fade-up stagger-1">
+            Connecting <span class="highlight">Top Talent</span> with Leading Organisations
+          </h1>
+          <p class="hero-subtitle fade-up stagger-2">
+            A R Consulting & Human Resource Services bridges the gap between exceptional professionals and forward-thinking companies across Gujarat and India. Your hiring success is our mission.
+          </p>
+          <div class="hero-buttons fade-up stagger-3">
+            <a href="employers.html" class="btn-primary-custom"><i class="fas fa-building"></i> Hire Talent</a>
+            <a href="jobs.html" class="btn-outline-white"><i class="fas fa-search"></i> Find Jobs</a>
+          </div>
+          <div class="hero-stats fade-up stagger-4">
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="14" data-suffix="+">0+</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="5000" data-suffix="+">0+</div>
+              <div class="hero-stat-label">Placements Done</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="300" data-suffix="+">0+</div>
+              <div class="hero-stat-label">Client Companies</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="98" data-suffix="%">0%</div>
+              <div class="hero-stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-image-card fade-in stagger-2">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80" alt="Professional HR team meeting" class="hero-main-img" loading="eager" />
+            <div class="hero-float-card card-1">
+              <div class="float-icon green"><i class="fas fa-check-circle"></i></div>
+              <div class="float-info">
+                <div class="number">5,000+</div>
+                <div class="label">Successful Placements</div>
+              </div>
+            </div>
+            <div class="hero-float-card card-2">
+              <div class="float-icon blue"><i class="fas fa-users"></i></div>
+              <div class="float-info">
+                <div class="number">300+</div>
+                <div class="label">Partner Companies</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAR ===================== -->
+  <section class="stats-bar" aria-label="Key Statistics">
+    <div class="container">
+      <div class="row g-0">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-bar">
+            <div class="stat-icon-bar"><i class="fas fa-calendar-check"></i></div>
+            <div>
+              <div class="stat-number-bar" data-count="14" data-suffix="+">14+</div>
+              <div class="stat-label-bar">Years of Excellence</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-bar">
+            <div class="stat-icon-bar"><i class="fas fa-user-tie"></i></div>
+            <div>
+              <div class="stat-number-bar" data-count="5000" data-suffix="+">5000+</div>
+              <div class="stat-label-bar">Candidates Placed</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-bar">
+            <div class="stat-icon-bar"><i class="fas fa-building"></i></div>
+            <div>
+              <div class="stat-number-bar" data-count="300" data-suffix="+">300+</div>
+              <div class="stat-label-bar">Client Organisations</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-bar">
+            <div class="stat-icon-bar"><i class="fas fa-industry"></i></div>
+            <div>
+              <div class="stat-number-bar" data-count="20" data-suffix="+">20+</div>
+              <div class="stat-label-bar">Industries Served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES OVERVIEW ===================== -->
+  <section class="section-padding bg-light-custom" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title" id="services-heading">Comprehensive HR & Recruitment Solutions</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">From talent acquisition to HR consulting, we deliver end-to-end workforce solutions tailored to your business needs.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4 fade-up stagger-1">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="Recruitment Services" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon blue"><i class="fas fa-search-plus"></i></div>
+              <h4>Recruitment Services</h4>
+              <p>End-to-end recruitment covering sourcing, screening, and shortlisting the most qualified candidates for your open positions across all levels.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 fade-up stagger-2">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Executive Search" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon navy"><i class="fas fa-crown"></i></div>
+              <h4>Executive Search</h4>
+              <p>Specialised headhunting for C-suite, directors, and senior management roles. We identify and engage passive leaders who drive organisations forward.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 fade-up stagger-3">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Staffing Solutions" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon green"><i class="fas fa-users-cog"></i></div>
+              <h4>Staffing Solutions</h4>
+              <p>Flexible staffing for temporary, contract, and permanent requirements. Scale your workforce up or down based on project demands and business cycles.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 fade-up stagger-1">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="HR Consulting" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon teal"><i class="fas fa-chart-line"></i></div>
+              <h4>HR Consulting</h4>
+              <p>Strategic HR advisory covering policy formulation, workforce planning, compliance, and organisational development to build high-performance teams.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 fade-up stagger-2">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="Payroll Management" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon orange"><i class="fas fa-file-invoice-dollar"></i></div>
+              <h4>Payroll Management</h4>
+              <p>Accurate, compliant, and timely payroll processing with full statutory compliance — PF, ESIC, TDS, and more — so you focus on your core business.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 fade-up stagger-3">
+          <div class="service-card service-card-img h-100">
+            <div class="service-thumb">
+              <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&q=80" alt="Talent Acquisition" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <div class="service-icon purple"><i class="fas fa-bullseye"></i></div>
+              <h4>Talent Acquisition</h4>
+              <p>Data-driven talent acquisition strategy aligning workforce needs with business objectives, employer branding, and long-term succession planning.</p>
+              <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5 fade-up">
+        <a href="services.html" class="btn-primary-custom"><i class="fas fa-th-large"></i> View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT STRIP ===================== -->
+  <section class="section-padding" aria-labelledby="about-strip-heading">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 fade-up">
+          <div style="position:relative;">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80" alt="HR team collaboration" class="img-fluid rounded-3 shadow-lg" style="height:420px;object-fit:cover;width:100%;" loading="lazy" />
+            <div style="position:absolute;bottom:-20px;right:-20px;background:#fff;border-radius:16px;padding:20px 24px;box-shadow:0 12px 40px rgba(10,61,98,0.15);border:1px solid #e8edf2;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <div style="width:48px;height:48px;background:linear-gradient(135deg,#0A3D62,#3498DB);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem;"><i class="fas fa-award"></i></div>
+                <div>
+                  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:1.3rem;color:#0A3D62;line-height:1;">ISO Certified</div>
+                  <div style="font-size:0.78rem;color:#5d6d7e;">Quality Management</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 fade-up stagger-2">
+          <span class="section-label">About AR Consulting</span>
+          <h2 class="section-title" id="about-strip-heading">14+ Years of Building Careers &amp; Businesses</h2>
+          <div class="divider-line"></div>
+          <p style="color:#5d6d7e;font-size:0.95rem;line-height:1.8;margin-bottom:20px;">
+            Founded in Gandhidham, Gujarat, A R Consulting & Human Resource Services has grown to become one of the most reliable recruitment and HR consultancy firms in Kutch and across Gujarat. We operate at the intersection of people and business — helping organisations discover the talent they need while empowering job seekers to advance their careers.
+          </p>
+          <p style="color:#5d6d7e;font-size:0.95rem;line-height:1.8;margin-bottom:28px;">
+            Our team of dedicated HR professionals brings deep industry knowledge, an extensive candidate network, and a commitment to personalised service. We don't just fill vacancies — we build lasting partnerships with both our clients and candidates.
+          </p>
+          <div class="row g-3 mb-32">
+            <div class="col-6">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:36px;height:36px;background:rgba(46,204,113,0.12);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#27ae60;flex-shrink:0;"><i class="fas fa-check"></i></div>
+                <span style="font-size:0.9rem;font-weight:600;color:#2C3E50;">Rapid Placement</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:36px;height:36px;background:rgba(46,204,113,0.12);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#27ae60;flex-shrink:0;"><i class="fas fa-check"></i></div>
+                <span style="font-size:0.9rem;font-weight:600;color:#2C3E50;">Industry Specialists</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:36px;height:36px;background:rgba(46,204,113,0.12);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#27ae60;flex-shrink:0;"><i class="fas fa-check"></i></div>
+                <span style="font-size:0.9rem;font-weight:600;color:#2C3E50;">Pan-India Network</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:36px;height:36px;background:rgba(46,204,113,0.12);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#27ae60;flex-shrink:0;"><i class="fas fa-check"></i></div>
+                <span style="font-size:0.9rem;font-weight:600;color:#2C3E50;">Confidential Process</span>
+              </div>
+            </div>
+          </div>
+          <a href="about.html" class="btn-primary-custom mt-3"><i class="fas fa-arrow-right"></i> Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PHOTO GALLERY STRIP ===================== -->
+  <section class="section-padding" aria-label="Company photo gallery">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="section-label">Our World</span>
+        <h2 class="section-title">People, Process &amp; Purpose</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">A glimpse inside AR Consulting — the team, the office, and the moments that define our culture of excellence.</p>
+      </div>
+      <div class="gallery-grid fade-up stagger-1">
+        <div class="g-item g-item-tall">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=700&q=80" alt="HR team in strategy meeting" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Strategy Sessions</span></div>
+        </div>
+        <div class="g-item">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700&q=80" alt="Collaborative team workspace" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Collaborative Culture</span></div>
+        </div>
+        <div class="g-item g-item-wide">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Modern corporate office" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Our Gandhidham Office</span></div>
+        </div>
+        <div class="g-item">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=700&q=80" alt="Candidate interview process" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Candidate Interviews</span></div>
+        </div>
+        <div class="g-item">
+          <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=700&q=80" alt="Team training workshop" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Training Workshops</span></div>
+        </div>
+        <div class="g-item">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&q=80" alt="Client consultation meeting" loading="lazy" />
+          <div class="g-overlay"><span class="g-label">Client Consultations</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section class="section-padding bg-light-custom" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="section-label">Our Advantage</span>
+        <h2 class="section-title" id="why-heading">Why Leading Companies Choose Us</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">We combine local expertise with national reach to deliver recruitment outcomes that matter.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up stagger-1">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-users"></i></div>
+            <div>
+              <h5>Experienced HR Team</h5>
+              <p>Our recruiters average 8+ years in talent acquisition across diverse industries. Deep domain expertise means faster, more accurate matches for your roles.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-2">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h5>Fast Hiring Process</h5>
+              <p>We deliver qualified shortlists within 72 hours of mandate receipt. Our streamlined process eliminates delays so your critical positions are filled faster.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-medal"></i></div>
+            <div>
+              <h5>Quality-First Approach</h5>
+              <p>Every candidate undergoes rigorous technical, aptitude, and behavioural assessment before presentation — ensuring only the best reach your interview stage.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-1">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-industry"></i></div>
+            <div>
+              <h5>Deep Industry Expertise</h5>
+              <p>From manufacturing and logistics to IT, finance, and healthcare — our specialists understand the unique requirements of 20+ industries across Gujarat.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-2">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-handshake"></i></div>
+            <div>
+              <h5>Dedicated Account Support</h5>
+              <p>Each client receives a dedicated relationship manager. Single point of contact, proactive communication, and quarterly business reviews — we're your HR partner.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+            <div>
+              <h5>Verified Candidate Database</h5>
+              <p>Our proprietary database of 50,000+ pre-screened professionals across Gujarat and India means we access the right talent — fast, every time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section-padding" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="section-label">Our Process</span>
+        <h2 class="section-title" id="process-heading">Simple. Efficient. Proven.</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">A transparent, five-step recruitment process designed to save you time and deliver results.</p>
+      </div>
+      <div class="row g-4 position-relative">
+        <div class="col-6 col-md-4 col-lg-2dot4 fade-up stagger-1">
+          <div class="process-step">
+            <div class="step-number">01</div>
+            <h5>Understand Requirements</h5>
+            <p>In-depth job brief and client consultation to align expectations.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2dot4 fade-up stagger-2">
+          <div class="process-step">
+            <div class="step-number">02</div>
+            <h5>Source Candidates</h5>
+            <p>Multi-channel sourcing from our database, job portals, and network.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2dot4 fade-up stagger-3">
+          <div class="process-step">
+            <div class="step-number">03</div>
+            <h5>Screen &amp; Assess</h5>
+            <p>Rigorous skills, aptitude, and cultural-fit evaluation.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2dot4 fade-up stagger-4">
+          <div class="process-step">
+            <div class="step-number">04</div>
+            <h5>Client Interviews</h5>
+            <p>Shortlisted candidates presented with detailed profiles and scheduling support.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2dot4 fade-up stagger-5">
+          <div class="process-step">
+            <div class="step-number">05</div>
+            <h5>Offer &amp; Onboarding</h5>
+            <p>Offer negotiation, joining support, and 90-day post-placement follow-up.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INDUSTRIES ===================== -->
+  <section class="section-padding-sm" style="background:var(--primary);" aria-labelledby="industries-heading">
+    <div class="container">
+      <div class="text-center mb-4 fade-up">
+        <span class="section-label" style="background:rgba(255,255,255,0.1);color:#fff;">Industries We Serve</span>
+        <h2 class="section-title" id="industries-heading" style="color:#fff;">Across 20+ Industry Sectors</h2>
+      </div>
+      <div class="row g-3 justify-content-center fade-up stagger-1">
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-microchip" style="color:var(--accent);"></i> Information Technology
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-industry" style="color:var(--accent);"></i> Manufacturing
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-ship" style="color:var(--accent);"></i> Logistics & Shipping
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-hospital" style="color:var(--accent);"></i> Healthcare
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-university" style="color:var(--accent);"></i> Banking & Finance
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-store" style="color:var(--accent);"></i> Retail & FMCG
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-hard-hat" style="color:var(--accent);"></i> Construction & EPC
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-auto">
+          <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:50px;padding:10px 22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.875rem;font-weight:500;white-space:nowrap;">
+            <i class="fas fa-graduation-cap" style="color:var(--accent);"></i> Education
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section-padding testimonial-section" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="section-label">Client Stories</span>
+        <h2 class="section-title" id="testimonials-heading">Trusted by Leading Organisations</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">Here's what our clients and candidates say about their experience with AR Consulting.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up stagger-1">
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"AR Consulting filled our entire factory operations team of 45 people within three weeks. Their understanding of manufacturing roles in the Kutch region is unmatched. The quality of candidates was exceptional — low attrition even after one year."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Rajesh Mehta" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Rajesh Mehta</div>
+                <div class="author-role">GM – HR, Adani Ports & SEZ, Mundra</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-2">
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"We've been working with AR Consulting for our finance and accounts hiring for over four years. Their team's professionalism, responsiveness, and ability to source quality candidates from across Gujarat is remarkable. Highly recommended."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Priya Shah" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Priya Shah</div>
+                <div class="author-role">Director – Finance, Essar Steel, Hazira</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-3">
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            <p class="testimonial-text">"As a fresher, I was worried about finding the right opportunity. AR Consulting guided me through every step — resume building, interview preparation, and industry guidance. I got placed at a reputed MNC within six weeks. Truly life-changing!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Amit Trivedi" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Amit Trivedi</div>
+                <div class="author-role">Software Engineer, Infosys, Ahmedabad</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLIENT LOGOS ===================== -->
+  <section class="section-padding-sm" style="background:var(--light-bg);" aria-label="Our client companies">
+    <div class="container">
+      <div class="text-center mb-4 fade-up">
+        <span class="section-label">Trusted By</span>
+        <h2 class="section-title">300+ Companies Hire Through Us</h2>
+        <div class="divider-line center"></div>
+        <p class="section-subtitle mx-auto">From Kutch-based manufacturers to national conglomerates — leading organisations trust AR Consulting to find their best talent.</p>
+      </div>
+      <div class="logo-strip fade-up stagger-1">
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=80&q=80" alt="Manufacturing Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">Adani Ports</div><div class="logo-pill-sector">Logistics & Ports</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=80&q=80" alt="Corporate Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">Essar Group</div><div class="logo-pill-sector">Steel & Energy</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=80&q=80" alt="IT Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">Infosys BPM</div><div class="logo-pill-sector">Information Technology</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=80&q=80" alt="Construction Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">L&amp;T Construction</div><div class="logo-pill-sector">EPC & Infrastructure</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=80&q=80" alt="Healthcare Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">Sun Pharma</div><div class="logo-pill-sector">Pharmaceuticals</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=80&q=80" alt="FMCG Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">ITC Limited</div><div class="logo-pill-sector">FMCG & Retail</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?w=80&q=80" alt="Finance Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">HDFC Bank</div><div class="logo-pill-sector">Banking & Finance</div></div>
+        </div>
+        <div class="logo-pill">
+          <img src="https://images.unsplash.com/photo-1590402494687-b32e93f20f7d?w=80&q=80" alt="Energy Client" class="logo-avatar" loading="lazy" />
+          <div><div class="logo-pill-name">ONGC Gujarat</div><div class="logo-pill-sector">Oil & Gas</div></div>
+        </div>
+      </div>
+      <div class="text-center mt-4 fade-up stagger-2">
+        <p style="font-size:0.85rem;color:var(--text-muted);">+ 290 more companies across Gujarat and India &nbsp;·&nbsp; <a href="employers.html" style="color:var(--secondary);font-weight:600;">Become a Partner <i class="fas fa-arrow-right" style="font-size:0.75rem;"></i></a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="section-padding cta-section" aria-labelledby="cta-heading">
+    <div class="container text-center cta-content fade-up">
+      <span class="section-label" style="background:rgba(255,255,255,0.15);color:#fff;">Ready to Get Started?</span>
+      <h2 class="mt-2 mb-4" id="cta-heading">Let's Build Your Dream Team — or Land Your Dream Job</h2>
+      <p>Whether you're an employer seeking top talent or a professional ready for your next career move, AR Consulting is your trusted partner every step of the way.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="employers.html" class="btn-primary-custom" style="background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.5);backdrop-filter:blur(10px);"><i class="fas fa-calendar-alt"></i> Schedule Consultation</a>
+        <a href="candidates.html" class="btn-accent-custom"><i class="fas fa-user-plus"></i> Register as Candidate</a>
+        <a href="contact.html" class="btn-outline-white"><i class="fas fa-phone"></i> Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LATEST JOBS TEASER ===================== -->
+  <section class="section-padding" aria-labelledby="jobs-teaser-heading">
+    <div class="container">
+      <div class="row align-items-center mb-5 fade-up">
+        <div class="col-md-8">
+          <span class="section-label">Latest Openings</span>
+          <h2 class="section-title mb-0" id="jobs-teaser-heading">Hot Jobs Right Now</h2>
+        </div>
+        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+          <a href="jobs.html" class="btn-outline-primary-custom">View All Jobs <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up stagger-1">
+          <div class="job-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="company-avatar" style="background:linear-gradient(135deg,#0A3D62,#3498DB);">IT</div>
+              <div><span class="job-badge urgent" style="margin-bottom:0;">Urgent Hiring</span></div>
+            </div>
+            <div class="job-title">Senior Software Engineer</div>
+            <div class="job-company"><i class="fas fa-building"></i> Leading IT Company, Ahmedabad</div>
+            <div class="job-tags">
+              <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Ahmedabad</span>
+              <span class="job-tag"><i class="fas fa-clock"></i> Full-Time</span>
+              <span class="job-tag"><i class="fas fa-briefcase"></i> 4–7 Yrs</span>
+            </div>
+            <div class="job-footer">
+              <div class="job-salary">₹8–14 LPA</div>
+              <a href="jobs.html" class="btn-secondary-custom" style="padding:8px 18px;font-size:0.82rem;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-2">
+          <div class="job-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="company-avatar" style="background:linear-gradient(135deg,#27ae60,#16a085);">MF</div>
+              <div><span class="job-badge full-time" style="margin-bottom:0;">Full-Time</span></div>
+            </div>
+            <div class="job-title">HR Manager</div>
+            <div class="job-company"><i class="fas fa-building"></i> Manufacturing Firm, Gandhidham</div>
+            <div class="job-tags">
+              <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Gandhidham</span>
+              <span class="job-tag"><i class="fas fa-clock"></i> Full-Time</span>
+              <span class="job-tag"><i class="fas fa-briefcase"></i> 5–8 Yrs</span>
+            </div>
+            <div class="job-footer">
+              <div class="job-salary">₹5–8 LPA</div>
+              <a href="jobs.html" class="btn-secondary-custom" style="padding:8px 18px;font-size:0.82rem;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up stagger-3">
+          <div class="job-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="company-avatar" style="background:linear-gradient(135deg,#e67e22,#d35400);">SM</div>
+              <div><span class="job-badge full-time" style="margin-bottom:0;">Full-Time</span></div>
+            </div>
+            <div class="job-title">Sales Manager – FMCG</div>
+            <div class="job-company"><i class="fas fa-building"></i> National FMCG Brand, Gujarat</div>
+            <div class="job-tags">
+              <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Gujarat Wide</span>
+              <span class="job-tag"><i class="fas fa-clock"></i> Full-Time</span>
+              <span class="job-tag"><i class="fas fa-briefcase"></i> 6+ Yrs</span>
+            </div>
+            <div class="job-footer">
+              <div class="job-salary">₹7–12 LPA</div>
+              <a href="jobs.html" class="btn-secondary-custom" style="padding:8px 18px;font-size:0.82rem;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="footer-brand-name">A R Consulting</div>
+            <div class="footer-brand-sub">Human Resource Services</div>
+            <p class="footer-desc">Gandhidham's leading HR consultancy since 2010. Connecting top talent with the right opportunities across Gujarat and India. Your success is our commitment.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="footer-heading">Quick Links</div>
+            <ul class="footer-links">
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="jobs.html"><i class="fas fa-chevron-right"></i> Job Openings</a></li>
+              <li><a href="employers.html"><i class="fas fa-chevron-right"></i> For Employers</a></li>
+              <li><a href="candidates.html"><i class="fas fa-chevron-right"></i> For Candidates</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="footer-heading">Our Services</div>
+            <ul class="footer-links">
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Recruitment</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Executive Search</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Temp Staffing</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Bulk Hiring</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> HR Outsourcing</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Payroll Services</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Talent Management</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <div class="footer-heading">Contact Information</div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="footer-contact-text">Ward 12-B, Sector 8, Near Bus Stand,<br />Gandhidham, Kutch – 370201, Gujarat, India</div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="footer-contact-text"><a href="tel:+919876543210" style="color:inherit;">+91 98765 43210</a><br /><a href="tel:+912836220100" style="color:inherit;">+91 2836 220100</a></div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="footer-contact-text"><a href="mailto:info@arconsultinghr.in" style="color:inherit;">info@arconsultinghr.in</a><br /><a href="mailto:careers@arconsultinghr.in" style="color:inherit;">careers@arconsultinghr.in</a></div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="footer-contact-icon"><i class="fas fa-clock"></i></div>
+              <div class="footer-contact-text">Monday – Saturday: 9:00 AM – 6:00 PM<br />Sunday: Closed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <p class="footer-bottom-text mb-0">© 2024 A R Consulting & Human Resource Services. All rights reserved. | Gandhidham, Gujarat</p>
+        <p class="footer-bottom-text mb-0">Designed with <i class="fas fa-heart" style="color:#e74c3c;font-size:0.75rem;"></i> for Excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/919876543210?text=Hello%20AR%20Consulting%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" data-bs-toggle="tooltip" data-bs-placement="left" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+  <style>
+    .col-lg-2dot4 { width: 20%; }
+    @media (max-width: 991px) { .col-lg-2dot4 { width: 50%; } }
+    @media (max-width: 575px) { .col-lg-2dot4 { width: 100%; } }
+  </style>
+</body>
+</html>
